@@ -1,0 +1,43 @@
+{
+  "id": "biology",
+  "subject": "Biology",
+  "description": "Foundational biology — cells, genetics, evolution, and ecosystems.",
+  "icon": "🧬",
+  "questions": [
+    {
+      "id": "bio-1",
+      "concept": "Cell Theory",
+      "prompt": "Explain the three main ideas of cell theory. Why is it considered one of the most important ideas in biology?",
+      "referenceAnswer": "Cell theory states: (1) all living things are made of cells, (2) cells are the basic unit of structure and function in organisms, and (3) all cells come from pre-existing cells. It's foundational because it unifies all of biology — every organism, from bacteria to humans, follows these principles.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio-2",
+      "concept": "DNA Replication",
+      "prompt": "Explain how DNA makes a copy of itself. Why is it important that the copy is accurate?",
+      "referenceAnswer": "DNA replication starts when the double helix unwinds and the two strands separate (like unzipping). Each strand serves as a template — DNA polymerase reads it and adds complementary bases (A with T, C with G) to build a new strand. Accuracy matters because errors (mutations) can cause diseases or cell malfunction. Proofreading enzymes fix most errors.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio-3",
+      "concept": "Natural Selection",
+      "prompt": "Explain natural selection in your own words. How does it lead to evolution over time?",
+      "referenceAnswer": "Natural selection is the process where organisms with traits better suited to their environment survive and reproduce more successfully. Over generations, these advantageous traits become more common in the population. It requires variation (differences between individuals), heritability (traits passed to offspring), and differential survival. Over long periods, this accumulation of changes leads to evolution.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "bio-4",
+      "concept": "Photosynthesis",
+      "prompt": "Explain photosynthesis. Where does the plant get its 'food' from — the soil or somewhere else?",
+      "referenceAnswer": "Photosynthesis is how plants convert light energy into chemical energy (glucose). Plants absorb CO₂ from the air and water from the soil, then use sunlight to combine them into glucose and oxygen (6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂). The plant's 'food' (sugar) is actually built from carbon dioxide in the air, not from the soil. Soil provides minerals and water, but the bulk of plant mass comes from atmospheric CO₂.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "bio-5",
+      "concept": "Mitosis vs. Meiosis",
+      "prompt": "What's the difference between mitosis and meiosis? Why does your body need both?",
+      "referenceAnswer": "Mitosis produces two identical cells with the same chromosome number (for growth and repair). Meiosis produces four genetically unique cells with half the chromosomes (for making sex cells/gametes). The body needs mitosis for everyday cell replacement and growth, and meiosis for reproduction — halving chromosomes ensures that when sperm meets egg, the offspring has the correct total number.",
+      "difficulty": "hard"
+    }
+  ]
+}

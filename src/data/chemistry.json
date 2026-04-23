@@ -1,0 +1,43 @@
+{
+  "id": "chemistry",
+  "subject": "Chemistry",
+  "description": "High school chemistry fundamentals — atoms, bonds, reactions, and more.",
+  "icon": "🧪",
+  "questions": [
+    {
+      "id": "chem-1",
+      "concept": "Covalent Bond",
+      "prompt": "Imagine you're explaining to a 10-year-old: what is a covalent bond and why do atoms form them?",
+      "referenceAnswer": "A covalent bond forms when two atoms share one or more pairs of electrons to achieve a stable electron configuration. Unlike ionic bonds where electrons are transferred, covalent bonds involve mutual sharing. Atoms form them because sharing electrons allows both atoms to fill their outer electron shells, reaching a lower energy state.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem-2",
+      "concept": "The Mole",
+      "prompt": "Explain what a 'mole' means in chemistry. Why do chemists use it instead of just counting atoms?",
+      "referenceAnswer": "A mole is a unit representing 6.022 × 10²³ particles (Avogadro's number). Chemists use it because individual atoms are far too small and numerous to count. The mole bridges the gap between the atomic scale and measurable lab quantities — one mole of any element has a mass in grams equal to its atomic mass.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem-3",
+      "concept": "pH Scale",
+      "prompt": "Explain what pH measures and what it means for something to be acidic vs. basic.",
+      "referenceAnswer": "pH measures the concentration of hydrogen ions (H⁺) in a solution on a scale from 0 to 14. A pH below 7 is acidic (more H⁺ ions), pH 7 is neutral, and above 7 is basic/alkaline (fewer H⁺ ions). Each unit change represents a tenfold change in H⁺ concentration, making the scale logarithmic.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "chem-4",
+      "concept": "Balancing Chemical Equations",
+      "prompt": "Why do we need to balance chemical equations? Explain what it means for an equation to be balanced.",
+      "referenceAnswer": "Balancing chemical equations ensures the law of conservation of mass is satisfied — atoms cannot be created or destroyed in a chemical reaction. A balanced equation has the same number of each type of atom on both the reactant and product sides. We adjust coefficients (not subscripts) to achieve this balance.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "chem-5",
+      "concept": "Exothermic vs. Endothermic Reactions",
+      "prompt": "Explain the difference between exothermic and endothermic reactions. Give an everyday example of each.",
+      "referenceAnswer": "Exothermic reactions release energy (usually heat) to the surroundings — the products have less energy than the reactants. Examples include combustion (burning wood) and rusting. Endothermic reactions absorb energy from the surroundings — the products have more energy than the reactants. Examples include photosynthesis and melting ice.",
+      "difficulty": "easy"
+    }
+  ]
+}

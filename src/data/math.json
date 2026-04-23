@@ -1,0 +1,43 @@
+{
+  "id": "math",
+  "subject": "Algebra & Geometry",
+  "description": "Core math concepts from algebra, geometry, and pre-calculus.",
+  "icon": "📐",
+  "questions": [
+    {
+      "id": "math-1",
+      "concept": "Slope of a Line",
+      "prompt": "Explain what the slope of a line represents. How would you describe it to someone who has never taken a math class?",
+      "referenceAnswer": "Slope measures how steep a line is — it's the ratio of vertical change (rise) to horizontal change (run) between any two points on the line. A positive slope means the line goes uphill left to right, negative means downhill. A slope of 2 means for every 1 unit you move right, you go up 2 units.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "math-2",
+      "concept": "Quadratic Formula",
+      "prompt": "What does the quadratic formula do, and why is it useful? Don't just recite the formula — explain what it accomplishes.",
+      "referenceAnswer": "The quadratic formula finds the x-values where a parabola (ax² + bx + c = 0) crosses the x-axis. It works for any quadratic equation, even when factoring is difficult or impossible. The discriminant (b² - 4ac) tells you whether there are two real solutions, one repeated solution, or no real solutions.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "math-3",
+      "concept": "Pythagorean Theorem",
+      "prompt": "Explain the Pythagorean theorem. Why does it only work for right triangles?",
+      "referenceAnswer": "The Pythagorean theorem states that in a right triangle, the square of the hypotenuse equals the sum of the squares of the other two sides (a² + b² = c²). It only works for right triangles because the relationship depends on the 90-degree angle — the hypotenuse is always opposite the right angle and is the longest side.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "math-4",
+      "concept": "Logarithms",
+      "prompt": "Explain what a logarithm is. How does it relate to exponents?",
+      "referenceAnswer": "A logarithm is the inverse of exponentiation. log_b(x) = y means b^y = x. It answers the question: 'What power do I raise b to in order to get x?' For example, log₂(8) = 3 because 2³ = 8. Logarithms turn multiplication into addition and are essential for working with exponential growth.",
+      "difficulty": "hard"
+    },
+    {
+      "id": "math-5",
+      "concept": "Functions",
+      "prompt": "What is a function in math? Explain why not every relationship between numbers is a function.",
+      "referenceAnswer": "A function is a rule that assigns exactly one output to each input. If you put in a value of x, you get exactly one value of y. A relationship like x² + y² = 1 (a circle) is not a function because one x-value can produce two y-values. The vertical line test checks this — if a vertical line crosses the graph more than once, it's not a function.",
+      "difficulty": "medium"
+    }
+  ]
+}

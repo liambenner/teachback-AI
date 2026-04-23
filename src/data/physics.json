@@ -1,0 +1,36 @@
+{
+  "id": "physics",
+  "subject": "Physics",
+  "description": "Introductory physics — forces, energy, waves, and motion.",
+  "icon": "⚡",
+  "questions": [
+    {
+      "id": "phys-1",
+      "concept": "Newton's First Law",
+      "prompt": "Explain Newton's First Law of Motion. Why doesn't a ball rolling on the ground keep rolling forever?",
+      "referenceAnswer": "Newton's First Law (inertia) states that an object at rest stays at rest, and an object in motion stays in motion at constant velocity, unless acted on by an external force. A ball stops rolling because friction (from the ground) and air resistance are external forces slowing it down. In a frictionless environment (like space), it would keep going forever.",
+      "difficulty": "easy"
+    },
+    {
+      "id": "phys-2",
+      "concept": "Conservation of Energy",
+      "prompt": "What does 'conservation of energy' mean? If energy can't be destroyed, where does it go when a ball stops bouncing?",
+      "referenceAnswer": "Conservation of energy means energy cannot be created or destroyed, only transformed from one form to another. When a ball stops bouncing, its kinetic energy isn't destroyed — it's converted to thermal energy (heat) through deformation of the ball and friction with the ground, plus sound energy from each bounce. The total energy in the system remains constant.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phys-3",
+      "concept": "Gravity",
+      "prompt": "Explain what gravity is and why heavier objects don't fall faster than lighter ones (ignoring air resistance).",
+      "referenceAnswer": "Gravity is a force of attraction between any two objects with mass. On Earth, it accelerates all objects downward at ~9.8 m/s². Heavier objects don't fall faster because while gravity pulls harder on more massive objects, those objects also have more inertia (resistance to acceleration). These two effects cancel perfectly — F=ma means a=F/m=g for all masses.",
+      "difficulty": "medium"
+    },
+    {
+      "id": "phys-4",
+      "concept": "Waves",
+      "prompt": "What is a wave? Explain the difference between how sound waves and light waves travel.",
+      "referenceAnswer": "A wave is a disturbance that transfers energy from one place to another without transferring matter. Sound waves are mechanical — they need a medium (air, water, solid) and travel by compressing and expanding particles. Light waves are electromagnetic — they don't need a medium and can travel through vacuum. Sound is longitudinal (vibrations parallel to travel), while light is transverse (vibrations perpendicular to travel).",
+      "difficulty": "hard"
+    }
+  ]
+}
